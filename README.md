@@ -38,6 +38,10 @@ Every two weeks an AI agent reads a curated set of sources, searches the open we
 
 Start from [`method/architecture.md`](method/architecture.md) for the full design.
 
+## Contributing
+
+Pull requests from outside contributors are not accepted. The wiki changes only through the scheduled runs, reviewed by the maintainer.
+
 ## Credits
 
 The incremental page-update rules (surgical edits, impact plan, canonical home for each concept) are adapted from [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki).
