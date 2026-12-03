@@ -23,7 +23,13 @@ topic_id: "1"
 - As of May 2026, a preprint benchmark of ranking-manipulation methods found simple black-box rewriting matched or beat gradient-based attacks on a small open model and could evade some detectors, a reminder that citation signals can be gamed. [GEO-Bench](https://arxiv.org/abs/2605.29107) [single source]
 - Citation persistence is short: as of September 2026, Profound, a vendor, reports a median citation half-life of 11 days across 883,000 pages and seven engines. Full detail on [Measurement and impact](measurement-and-impact.html). [Profound](https://www.tryprofound.com/blog/the-half-life-of-an-ai-citation-is-11-days) [single source]
 
+- As of November 2026, according to Search Engine Journal's coverage of new Google documentation (the Google page itself was not located), AI search works in four steps: retrieval from the Search index, related-query expansion, grounding and corroboration, and display, with ordinary ranking and quality signals still deciding which sources appear. [Search Engine Journal](https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343) [single source]
+- As of November 2026, according to Profound, a vendor, YouTube is the most cited domain in AI Overviews (8.75% citation share) and AI Mode (7.68%) but ranks 361st in ChatGPT (0.03%), so citation sources differ sharply by engine. [Profound](https://tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode) [single source]
+- As of November 2026, in HubSpot data analysed by Kevin Indig (about 210M prompt runs, May-September 2026), citations and brand mentions did not move together (Gemini +0.92, Perplexity +0.67, ChatGPT -0.23 correlation over July-September) and engine releases shifted citations per prompt by 27-55% within weeks. Detail on [Measurement and impact](measurement-and-impact.html). [Growth Memo](https://www.growth-memo.com/p/denominaitor) [single source]
+
 **Crawlers, controls and data sources**
+- As of November 2026, in a matched comparison by Kevin Indig and AirOps (the author advises AirOps), sites blocking OpenAI's GPTBot while allowing its search bots were cited about 30% less in ChatGPT (3.9 vs 5.6 per 10,000 answers), and sites outside the top 1 million were named 27-29% less often; the author notes selection bias and an inconclusive 8-week before/after test. [Growth Memo](https://www.growth-memo.com/p/the-impact-of-blocking-ai-training) [single source]
+- As of December 2026, Google's official blog says Favorites, a button for a site, makes favorited sites more likely to appear as supporting links in AI Mode and AI Overviews. [Google Search Central Blog](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) [single source]
 - As of October 2026, Google's official announcement says Google supports a shared robots.txt token for AI training preferences (draft IETF AIPREF work), treated as a Google-Extended disallow; sites that allow Google-Extended can be eligible for Gemini Apps grounding responses. Google plans support in 2027. [Google Search Central Blog](https://developers.google.com/search/blog/2026/10/ai-training-control) [single source]
 - As of November 2026, Google's official documentation states that AI features need only normal indexing and snippet eligibility, with preview limits set through nosnippet, data-nosnippet, max-snippet or noindex. [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features) [single source]
 - As of November 2026, ChatGPT answers draw on training data, live search, licensed publisher content and user context, according to Ahrefs, a vendor, which also reports only about 8% of ChatGPT citations rank in the Google or Bing top 10 for the same prompt. [Ahrefs](https://ahrefs.com/blog/where-does-chatgpt-get-its-information) [single source]
@@ -34,11 +40,12 @@ topic_id: "1"
 ## Open contradictions
 
 - **How closely citations follow classic rankings.** Ahrefs reports about 8% of ChatGPT citations in the Google or Bing top 10 ([Ahrefs](https://ahrefs.com/blog/where-does-chatgpt-get-its-information)); Google says generative features are rooted in core ranking and quality systems ([Google guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). The measures, engines and dates differ, and none of these is a controlled comparison.
+- **Do training-bot blocks cost visibility?** Indig and AirOps find GPTBot blockers cited about 30% less in ChatGPT while overall mentions held within 7% ([Growth Memo](https://www.growth-memo.com/p/the-impact-of-blocking-ai-training)); the author's own 8-week before/after test was inconclusive, and the comparison may reflect which sites choose to block.
 - **Do generic GEO tactics work?** The original GEO paper reports gains of up to 40% ([paper](https://arxiv.org/abs/2311.09735)); the 2026 survey argues these gains hold only for already-retrieved content and do not show organic discoverability ([survey](https://arxiv.org/abs/2607.14035)).
 
 ## Last updated
 
-2026-11-18, run 2026-11-18 (run zero).
+2026-12-01, run 2026-12-01.
 
 ## Sources
 
