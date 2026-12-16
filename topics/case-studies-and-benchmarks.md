@@ -17,6 +17,8 @@ topic_id: "5"
 - As of July 2026, a critical survey preprint finds no reviewed technique shows a stable cross-platform effect on organic discoverability or downstream behaviour. [Survey](https://arxiv.org/abs/2607.14035) [single source]
 
 **Applied evidence**
+- Retail, as of November 2026: according to iPullRank, an agency using Profound data on 416 shopping prompts, best-of lists rose to 65% of Toys citations in Black Friday week 2025 (from 46%), brand visibility moved under two points, and the cheapest product was listed first only 8-15% of the time; only 14-25 Black Friday prompts per category, data ending 10 November. [iPullRank](https://ipullrank.com/black-friday-ai-search-shopping) [single source]
+- Retail, as of November 2026: according to Peec AI, a vendor, Amazon held under 0.1% of US merchant slots in product cards while Walmart led ChatGPT at 13.3%, and 69% of AI Overviews shopping answers with sources cited social or video platforms against under 1% for ChatGPT. One holiday period, US only. [Peec AI](https://peec.ai/blog/black-friday-ai-search) [single source]
 - B2B, as of November 2026: in a survey of 200 software-buyer experiences (with Wynter, in which the author has invested), AI chats added a new vendor for 62.7% of 158 respondents who already had vendors in mind; 72.5% visited vendor sites and 48% searched Google afterwards; 78 of 126 who chose a vendor said it appeared in the first answer. Self-reported. [Growth Memo](https://www.growth-memo.com/p/how-software-buyers-use-ai) [single source]
 - As of 2026, a study of 100 B2B "best" queries found brands' own listicles were cited but omitted from the recommendation about 69% of the time; see [How answer engines work](how-answer-engines-work.html). [Search Engine Land](https://searchengineland.com/google-ai-overviews-cite-self-serving-listicles-recommend-competitors-480573)
 - Agency and vendor case studies reporting multi-fold AI visibility or trial gains were found by open search but not ingested: baselines, periods and attribution are self-reported and no independent confirmation was found (see the run report).
@@ -27,7 +29,7 @@ topic_id: "5"
 
 ## Last updated
 
-2026-11-18, run 2026-11-18 (run zero).
+2026-12-01, run 2026-12-01.
 
 ## Sources
 
