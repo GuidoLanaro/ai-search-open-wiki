@@ -25,15 +25,18 @@ topic_id: "2"
 - As of 2026, listicles are heavily cited but self-promotional ones often do not earn the recommendation: the brand was cited yet omitted in about 69% of 100 B2B queries, and a preprint also found ranked listicles to be the top cited format, about 21% of citations (see [Case studies and benchmarks](case-studies-and-benchmarks.html)). [Search Engine Land](https://searchengineland.com/google-ai-overviews-cite-self-serving-listicles-recommend-competitors-480573) [corroborated]
 - As of November 2026, Ahrefs, a vendor, found no statistically meaningful change in ChatGPT citations after adding structured data in one of its studies, which is consistent with Google's statement that no special schema exists for AI features. [Ahrefs](https://ahrefs.com/blog/where-does-chatgpt-get-its-information) [single source]
 - As of July 2026, a preprint survey of the GEO literature finds that citation-oriented rewrites can impair retrieval and that gains from generic tactics are not shown to increase organic discoverability. [Critical GEO survey](https://arxiv.org/abs/2607.14035) [single source]. See [How answer engines work](how-answer-engines-work.html) for the retrieval detail.
+- As of November 2026, a paper accepted at NeurIPS 2026 reports that diagnosing why a page is not cited and repairing that problem raised citation rates by 15-40% (relative) while changing about 5% of content, against 25% for baselines; generic optimization could harm long-tail content. Benchmark evidence, not live traffic. [AgentGEO](https://arxiv.org/abs/2603.09296) [single source]
+- As of December 2026, according to Ahrefs, a vendor, 54% of pages ChatGPT cited had a passage directly answering the question against 22% of skipped pages (about 3,000 pages), and adding schema changed citations by a non-significant +2.2%. Correlational apart from its own schema test. [Ahrefs](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt) [single source]
+- As of December 2026, according to Peec AI, a vendor, pricing is the largest source of AI claims that contradict brands' own facts, so published prices are worth auditing. Detail on [Measurement and impact](measurement-and-impact.html). [Peec AI](https://peec.ai/blog/pricing-contradictions) [single source]
 
 ## Open contradictions
 
-- **Is there special optimization for AI search?** Google says it is still SEO with no special markup or files ([guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)); the original GEO paper reports content tactics can lift visibility by up to 40% ([paper](https://arxiv.org/abs/2311.09735)), and the 2026 survey says that holds only for already-retrieved content ([survey](https://arxiv.org/abs/2607.14035)). Google also advises against the chunking and rewriting that many practitioners recommend; no independent test of that was ingested this run.
+- **Is there special optimization for AI search?** Google says it is still SEO with no special markup or files ([guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)); the original GEO paper reports content tactics can lift visibility by up to 40% ([paper](https://arxiv.org/abs/2311.09735)), and the 2026 survey says that holds only for already-retrieved content ([survey](https://arxiv.org/abs/2607.14035)). Google also advises against the chunking and rewriting that many practitioners recommend. A NeurIPS 2026 paper finds targeted, page-specific repairs raise citation rates in benchmarks, which is not a test on Google's features ([AgentGEO](https://arxiv.org/abs/2603.09296)).
 - **Off-site mentions.** Google says manufactured mentions are not helpful ([guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)); Ahrefs finds mentions strongly correlated with AI visibility, without showing causation ([Ahrefs](https://ahrefs.com/blog/mention-types-ai-visibility)). These claims address different things (inauthentic versus organic mentions) and are kept side by side.
 
 ## Last updated
 
-2026-12-01, run 2026-12-01.
+2027-01-01, run 2027-01-01.
 
 ## Sources
 
